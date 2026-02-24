@@ -1,4 +1,4 @@
-import 'package:frontendhotel/features/ModProveedor/domain/entities/proveedor_input.dart';
+import 'package:frontendhotel/features/ModProveedor/domain/entities/proveedor_Entity.dart';
 import '../repositories/proveedor_repository.dart';
 
 class UpdateProveedor {
@@ -7,6 +7,6 @@ class UpdateProveedor {
   UpdateProveedor(this.repository);
 
   Future<void> call(ProveedorEntity proveedor, String id) {
-    return repository.updateProveedor(proveedor, id);
+    return repository.modificarProveedor(proveedor, id);
   }
 }

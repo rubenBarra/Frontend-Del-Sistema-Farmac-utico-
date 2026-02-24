@@ -5,7 +5,7 @@ class ProveedorEntity {
   final String? direccion;
   final String telefono;
   final String? correo;
-  final String? representante;
+  final String representante;
 
   ProveedorEntity({
     this.id,
@@ -14,6 +14,6 @@ class ProveedorEntity {
     this.direccion,
     required this.telefono,
     this.correo,
-    this.representante,
+    required this.representante,
   });
 }

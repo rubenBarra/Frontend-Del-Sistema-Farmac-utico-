@@ -1,7 +1,7 @@
-import '../entities/proveedor_input.dart';
+import '../entities/proveedor_Entity.dart';
 abstract class ProveedorRepository {
-  Future<List<ProveedorEntity>> getProveedores();
-  Future<void> addProveedor(ProveedorEntity proveedor);
-  Future<void> updateProveedor(ProveedorEntity proveedor, String id);
-  Future<void> deleteProveedor(String id);
+  Future<List<ProveedorEntity>> listaProveedores();
+  Future<String> crearProveedor(ProveedorEntity proveedor);
+  Future<bool> modificarProveedor(ProveedorEntity proveedor, String id);
+  Future<bool> eliminarProveedor(String id);
 }

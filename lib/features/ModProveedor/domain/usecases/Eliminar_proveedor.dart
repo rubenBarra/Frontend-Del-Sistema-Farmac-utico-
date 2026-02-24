@@ -6,6 +6,6 @@ class DeleteProveedor {
   DeleteProveedor(this.repository);
 
   Future<void> call(String id) {
-    return repository.deleteProveedor(id);
+    return repository.eliminarProveedor(id);
   }
 }

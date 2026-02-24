@@ -1,4 +1,4 @@
-import 'package:frontendhotel/features/ModProveedor/domain/entities/proveedor_input.dart';
+import 'package:frontendhotel/features/ModProveedor/domain/entities/proveedor_Entity.dart';
 import '../repositories/proveedor_repository.dart';
 
 class GetProveedores {
@@ -7,6 +7,6 @@ class GetProveedores {
   GetProveedores(this.repository);
 
   Future<List<ProveedorEntity>> call() {
-    return repository.getProveedores();
+    return repository.listaProveedores();
   }
 }
