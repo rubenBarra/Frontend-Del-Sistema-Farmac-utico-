@@ -1,12 +1,10 @@
-import 'package:frontendhotel/features/ModProveedor/domain/entities/proveedor_Entity.dart';
 import '../repositories/proveedor_repository.dart';
 
-class UpdateProveedor {
+class ModificarProveedorUseCases {
   final ProveedorRepository repository;
+  ModificarProveedorUseCases(this.repository);
 
-  UpdateProveedor(this.repository);
-
-  Future<void> call(ProveedorEntity proveedor, String id) {
-    return repository.modificarProveedor(proveedor, id);
+  Future<bool> call(Map<String, dynamic> input, String id) {
+    return repository.modificarProveedor(input, id);
   }
 }

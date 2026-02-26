@@ -1,11 +1,10 @@
 import '../repositories/proveedor_repository.dart';
 
-class DeleteProveedor {
+class EliminarProveedorUseCases {
   final ProveedorRepository repository;
+  EliminarProveedorUseCases(this.repository);
 
-  DeleteProveedor(this.repository);
-
-  Future<void> call(String id) {
+  Future<bool> call(String id) {
     return repository.eliminarProveedor(id);
   }
 }

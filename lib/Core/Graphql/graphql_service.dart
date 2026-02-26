@@ -7,11 +7,7 @@ class GraphqlService {
 
   GraphqlService(this._dioClient);
 
-  Future<dynamic> query(
-    String query, {
-    Map<String, dynamic>? variables,
-    required String rootField,
-  }) async {
+  Future<dynamic> query(String query, {Map<String, dynamic>? variables,required String rootField,}) async {
     return _execute("query", query, variables, rootField);
   }
 
@@ -19,12 +15,7 @@ class GraphqlService {
     return _execute("mutation", mutation, variables, rootField);
   }
 
-  Future<dynamic> _execute(
-    String type,
-    String document,
-    Map<String, dynamic>? variables,
-    String rootField,
-  ) async {
+  Future<dynamic> _execute(String type, String document, Map<String, dynamic>? variables, String rootField,) async {
     try {
       final response = await _dioClient.dio.post(
         '',

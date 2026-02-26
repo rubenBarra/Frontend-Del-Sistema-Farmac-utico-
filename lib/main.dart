@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import './features/ModProveedor/presentation/page/Proveedor_page.dart';
 
 void main() {
   runApp(const MyApp());
@@ -16,11 +17,34 @@ class MyApp extends StatelessWidget {
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.blue),
         useMaterial3: true,
       ),
-      home: const Scaffold(
+      home: ProveedorReceptorPage() /*Scaffold(
         body: Center(
-          child: Text('Bienvenido a Farmacia App'),
+          child: Column(
+            children: [
+              Text('Nombre'),
+              //SizedBox(height: 10),
+              SizedBox(
+                width: 600,
+                height: 25,
+                 child: TextField(
+                  style: TextStyle(
+                    fontSize: 15
+                  ),
+                  decoration: InputDecoration(
+                    labelText: 'Nombre',
+                    labelStyle: TextStyle(
+                      fontSize: 18
+                    ),
+                    border: OutlineInputBorder(),
+                    //isDense: true,
+                    contentPadding: EdgeInsets.zero,
+                  ),
+                ),
+              ),
+            ],
+          ),
         ),
-      ),
+      ),*/,
     );
   }
 }
